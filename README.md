@@ -86,12 +86,5 @@ and work on computer vision, from an ADHD screening system to real-time facial r
 
 ![Streak](https://streak-stats.demolab.com?user=smiromania&hide_border=true&background=0a0f0c&stroke=1f2b25&ring=72c506&fire=8ee019&currStreakLabel=72c506&sideLabels=aab6ad&dates=8b988f&currStreakNum=e9ede9&sideNums=e9ede9)
 
-</div>
-
-<div align="center">
-<sub>Dark bench-lab theme: phosphor lime on near-black, same palette as <a href="https://ionelul.com">ionelul.com</a></sub>
-</div>
-
-<div align="center">
 <a href="https://demo.ionelul.com" title="."><img src="https://img.shields.io/badge/%E2%80%8B-0d1117?style=flat-square&labelColor=0d1117" alt="." height="12"></a>
 </div>
